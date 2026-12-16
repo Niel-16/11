@@ -1,0 +1,4 @@
+Link aplikasi Streamlit (Final Project DMV 2026, Prediksi Pembatalan Reservasi Hotel):
+[ISI SETELAH DEPLOY, contoh: https://nama-app.streamlit.app]
+
+Cara deploy: unggah folder streamlit_app ke repositori GitHub publik, buka share.streamlit.io, pilih repositori, main file path = app.py.
